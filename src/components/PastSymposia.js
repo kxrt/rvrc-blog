@@ -45,7 +45,7 @@ const defaultLinks = [
   },
   {
     title: "AY 2025/26",
-    href: "http://rvrc-blog.vercel.app/",
+    href: "http://rvrc-blog.vercel.app/2026",
   }
 ];
 

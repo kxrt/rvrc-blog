@@ -7,6 +7,7 @@ import ProgrammeHighlights from "../../components/highlights/ProgrammeHighlights
 import PastSymposia from "../../components/PastSymposia";
 import { programmeEvents } from "../../constants/2027/ProgrammeEvents";
 import { COLOURS } from "../../constants/Colours";
+import { ELEMENT_PADDING, FONT_SIZES } from "../../constants/Sizes";
 
 import LandingBanner1 from "../../assets/2027/landing-banner-1.webp";
 import LandingBanner2 from "../../assets/2027/landing-banner-2.webp";
@@ -16,8 +17,6 @@ import Footer from "../../components/Footer";
 
 import Anne from "../../assets/2027/anne.webp";
 import Rector from "../../assets/2027/rector.webp";
-
-import { ELEMENT_PADDING } from "../../constants/SIZES";
 
 const images = [
   {
@@ -108,7 +107,7 @@ const Landing = () => {
       </Box>
 
       <Box sx={{paddingBlock: ELEMENT_PADDING, paddingInline: "10%"}}>
-        <p style={{ fontSize: "16pt", textAlign: "justify" }}>
+        <p style={{ fontSize: FONT_SIZES.descriptionText, textAlign: "justify" }}>
           The Ridge View Residential College (RVRC) Symposium 2027, themed {" "}
           <b style={{ color: COLOURS.accentGreen }}>
             ‘Beyond Borders: Shaping Sustainable Futures Together’
@@ -145,7 +144,7 @@ const Landing = () => {
           >
             'Beyond Borders: Shaping Sustainable Futures Together'
           </Typography>
-          <p style={{ fontSize: "16pt", color: COLOURS.black, textAlign: "justify" }}>
+          <p style={{ fontSize: FONT_SIZES.descriptionText, color: COLOURS.black, textAlign: "justify" }}>
             Beyond Borders: Shaping Sustainable Futures Together marks a new chapter for the annual RVRC Symposium, evolving 
             from a college platform into a regional stage for cross-institutional dialogue and collective action. 
             Grounded in RVRC's commitment to experiential learning and its established foundations in sustainability 
@@ -210,7 +209,7 @@ const Landing = () => {
 
                 <Typography
                   sx={{
-                    fontSize: "16pt",
+                    fontSize: FONT_SIZES.descriptionText,
                     color: COLOURS.white,
                     textAlign: "justify",
                     paddingTop: "8px",
@@ -331,7 +330,7 @@ const Landing = () => {
                 <br />
                 Former UN Under-Secretary-General
               </Typography>
-              <Typography sx={{ color: COLOURS.black, fontSize: "16pt", textAlign: "justify" }}>
+              <Typography sx={{ color: COLOURS.black, fontSize: FONT_SIZES.descriptionText, textAlign: "justify" }}>
                 It is an immense honour to invite Dr. Noeleen Heyzer as our Guest of Honour for the RVRC Symposium 2027. 
                 Dr. Heyzer is a distinguished social scientist, diplomat, and the Pro-Chancellor of the National 
                 University of Singapore (NUS), as well as the Rector of Ridge View Residential College (RVRC). 

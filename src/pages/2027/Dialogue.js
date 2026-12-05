@@ -4,7 +4,7 @@ import { Box, Stack, Grow, Typography, Grid } from "@mui/material";
 import Title from "../../components/Title";
 import Footer from "../../components/Footer";
 import { COLOURS } from "../../constants/Colours";
-import { ELEMENT_PADDING } from "../../constants/SIZES";
+import { ELEMENT_PADDING, FONT_SIZES } from "../../constants/Sizes";
 
 import SpeakerBiography from "../../components/SpeakerBiography";
 import humanLibrarySpeakers, { lightningWorkshops } from "../../constants/2027/Programme";
@@ -47,7 +47,7 @@ const Dialogue = () => {
           style={{ transformOrigin: "center bottom", transitionDelay: "250ms" }}
         >
           <Stack spacing={1}>
-          <Typography sx={{ fontSize: { md: "16pt" }, color: COLOURS.white, textAlign: "justify" }}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
             Lightning Workshops are short, hands-on sessions where community partners
             share their work through activities such as case studies, skills workshops, and interactive
             scenarios. In two 30-minute sessions, participants can try out the kinds of tasks and processes
@@ -107,7 +107,7 @@ const Dialogue = () => {
           style={{ transformOrigin: "center bottom", transitionDelay: "250ms" }}
         >
           <Stack spacing={1}>
-          <Typography sx={{ fontSize: { md: "16pt" }, color: COLOURS.white, textAlign: "justify" }}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
             The Student Roundtable will introduce a distinctive forum for engaging with pressing 
             global sustainability challenges. In place of a traditional white paper format, 
             delegates will participate in a structured discussion examining the benefits and 
@@ -144,10 +144,10 @@ const Dialogue = () => {
           >
             Overview
           </Typography>
-          <Typography sx={{ fontSize: "16pt", textAlign: "center", fontStyle: "italic"}}>
+          <Typography sx={{ fontSize: FONT_SIZES.descriptionText, textAlign: "center", fontStyle: "italic"}}>
             Key Discussion Question: Is a shift to ecotourism in Southeast Asian viable?
           </Typography>
-          <Typography sx={{ fontSize: "16pt", textAlign: "justify" }}>
+          <Typography sx={{ fontSize: FONT_SIZES.descriptionText, textAlign: "justify" }}>
             As Southeast Asia's natural landscapes face mounting pressure from mass tourism 
             and development, ecotourism has emerged as a proposed middle path — one that 
             promises economic opportunity without the environmental cost. Yet its viability 
@@ -205,7 +205,7 @@ const Dialogue = () => {
                 >
                   RVRC Fellow
                 </Typography>
-                <Typography sx={{ fontSize: "16pt", textAlign: "justify" }}>
+                <Typography sx={{ fontSize: FONT_SIZES.descriptionText, textAlign: "justify" }}>
                   Dr. Movin will serve as the moderator for the Student Roundtable focused on 
                   'Ecotourism in ASEAN'. His research focuses on biodiversity impact assessments, 
                   community-based conservation, and developing regional frameworks for biodiversity. 
@@ -272,7 +272,7 @@ const Dialogue = () => {
           style={{ transformOrigin: "center bottom", transitionDelay: "250ms" }}
         >
           <Stack spacing={1}>
-          <Typography sx={{ fontSize: { md: "16pt" }, color: COLOURS.white, textAlign: "justify" }}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
             In this segment, attendees gain deeper insight into Singapore's career landscape. 
             We are joined by three alumni speakers from different sectors who share their 
             experiences and perspectives within a safe and interactive space. The segment is 

@@ -10,7 +10,7 @@ import {
   thread2Events,
 } from "../../constants/2027/ProgrammeEvents";
 import { COLOURS } from "../../constants/Colours";
-import { ELEMENT_PADDING } from "../../constants/SIZES";
+import { ELEMENT_PADDING, FONT_SIZES } from "../../constants/Sizes";
 
 const Thread2 = () => {
   return (
@@ -56,7 +56,7 @@ const Thread2 = () => {
           style={{ transformOrigin: "center bottom", transitionDelay: "250ms" }}
         >
           <Stack spacing={1}>
-            <Typography sx={{ fontSize: { md: "16pt" }, color: COLOURS.white, textAlign: "justify" }}>
+            <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
               Highlighting how heritage and culture shape communities in a rapidly changing world, 
               this thread explores the importance of developing soft skills and cultural awareness 
               in building a more equitable shared future. Through conversations on cultural expressions 

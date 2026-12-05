@@ -1,13 +1,13 @@
 import React from "react";
 import { Grid, Grow, Stack, Typography } from "@mui/material";
 
-import Title from "../../components/2027/Title";
-import Footer from "../../components/2027/Footer";
+import Title from "../../components/Title";
+import Footer from "../../components/Footer";
 // import Thread2Image from "../../assets/2026/thread-2.webp";
 import SpeakerBiography from "../../components/SpeakerBiography";
 import { communityPartners, partnerInstitutions } from "../../constants/2027/PartnersDelegates";
 import { COLOURS } from "../../constants/Colours";
-import { ELEMENT_PADDING } from "../../constants/SIZES";
+import { ELEMENT_PADDING, FONT_SIZES } from "../../constants/Sizes";
 import PartnerUniversityCard from "../../components/PartnerUniversityCard";
 
 const PartnersDelegates = () => {
@@ -55,7 +55,7 @@ const PartnersDelegates = () => {
           style={{ transformOrigin: "center bottom", transitionDelay: "250ms" }}
         >
           <Stack spacing={1}>
-          <Typography sx={{ fontSize: { md: "16pt" }, color: COLOURS.white, textAlign: "justify" }}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
             RVRC Symposium 2027 community partners will host interactive booths offering attendees 
             the opportunity to learn about their work in environmental conservation, social inclusion, 
             and youth advocacy. Select community partners will also conduct lightning workshops, 
@@ -118,7 +118,7 @@ const PartnersDelegates = () => {
           style={{ transformOrigin: "center bottom", transitionDelay: "250ms" }}
         >
           <Stack spacing={2}>
-          <Typography sx={{ fontSize: { md: "16pt" }, color: COLOURS.white, textAlign: "justify" }}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
             The RVRC Symposium 2027 extends a formal invitation to outstanding student delegates 
             from selected partner universities across ASEAN and Asia to engage in a rigorous 
             exchange of ideas on sustainability, community engagement, and workplace readiness. 
@@ -126,7 +126,7 @@ const PartnersDelegates = () => {
             Symposium, bringing diverse cross-cultural perspectives that enrich dialogue across 
             different communities and contexts. 
           </Typography>
-          <Typography sx={{ fontSize: { md: "16pt" }, color: COLOURS.white, textAlign: "justify" }}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
             Selected international delegates will have the opportunity to participate in a curated 
             programme of academic and experiential activities, encompassing student poster presentations, 
             roundtable discussions and dialogue sessions, lightning workshops facilitated by community 

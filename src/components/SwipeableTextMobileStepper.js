@@ -24,7 +24,7 @@ function SwipeableTextMobileStepper({ images }) {
                   display: "block",
                   objectFit: "cover",
                   width: "100%",
-                  height: { xs: "55vh" },
+                  height: { xs: "55vh", md: "auto" },
                   maxHeight: { md: "95vh" },
                 }}
                 src={step.imgPath}

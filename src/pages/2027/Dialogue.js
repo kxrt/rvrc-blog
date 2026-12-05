@@ -144,10 +144,10 @@ const Dialogue = () => {
           >
             Overview
           </Typography>
-          <Typography sx={{ fontSize: FONT_SIZES.descriptionText, textAlign: "center", fontStyle: "italic"}}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, textAlign: "center", fontStyle: "italic"}}>
             Key Discussion Question: Is a shift to ecotourism in Southeast Asian viable?
           </Typography>
-          <Typography sx={{ fontSize: FONT_SIZES.descriptionText, textAlign: "justify" }}>
+          <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, textAlign: "justify" }}>
             As Southeast Asia's natural landscapes face mounting pressure from mass tourism 
             and development, ecotourism has emerged as a proposed middle path — one that 
             promises economic opportunity without the environmental cost. Yet its viability 
@@ -205,7 +205,7 @@ const Dialogue = () => {
                 >
                   RVRC Fellow
                 </Typography>
-                <Typography sx={{ fontSize: FONT_SIZES.descriptionText, textAlign: "justify" }}>
+                <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, textAlign: "justify" }}>
                   Dr. Movin will serve as the moderator for the Student Roundtable focused on 
                   'Ecotourism in ASEAN'. His research focuses on biodiversity impact assessments, 
                   community-based conservation, and developing regional frameworks for biodiversity. 

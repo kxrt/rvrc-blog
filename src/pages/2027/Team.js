@@ -1,9 +1,9 @@
 import React from "react";
 import { Grid, Stack } from "@mui/material";
 
-import Title from "../../components/2027/Title";
+import Title from "../../components/Title";
 import TeamMemberCard from "../../components/TeamMemberCard";
-import Footer from "../../components/2027/Footer";
+import Footer from "../../components/Footer";
 import teamMembers from "../../constants/2027/TeamMembers";
 
 const Team = () => {
@@ -20,6 +20,7 @@ const Team = () => {
           maxWidth: "1200px",
         }}
       >
+        {/* Committee Members */}
         {teamMembers.slice(0, 6).map((teamMember, index) => {
           const { name, position, image } = teamMember;
           return (
@@ -39,6 +40,7 @@ const Team = () => {
           maxWidth: "1200px",
         }}
       >
+        {/* Staff Advisors */}
         {teamMembers.slice(6, 10).map((teamMember, index) => {
           const { name, position, image } = teamMember;
           return (

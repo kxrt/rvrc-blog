@@ -107,7 +107,7 @@ const Landing = () => {
       </Box>
 
       <Box sx={{paddingBlock: ELEMENT_PADDING, paddingInline: "10%"}}>
-        <p style={{ fontSize: { md: FONT_SIZES.descriptionText }, textAlign: "justify" }}>
+        <Typography component="p" sx={{ fontSize: { md: FONT_SIZES.descriptionText }, textAlign: "justify" }}>
           The Ridge View Residential College (RVRC) Symposium 2027, themed {" "}
           <b style={{ color: COLOURS.accentGreen }}>
             ‘Beyond Borders: Shaping Sustainable Futures Together’
@@ -118,7 +118,7 @@ const Landing = () => {
           college, foregrounding RVRC’s integrated themes of sustainability and workplace 
           readiness. It is designed to facilitate meaningful networking, reflection and 
           shared learning among participants.
-        </p>
+        </Typography>
       </Box>
 
       <Box sx={{ backgroundColor: COLOURS.lightPurple, paddingBlock: ELEMENT_PADDING, paddingInline: "10%" }}>
@@ -144,7 +144,7 @@ const Landing = () => {
           >
             'Beyond Borders: Shaping Sustainable Futures Together'
           </Typography>
-          <p style={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.black, textAlign: "justify" }}>
+          <Typography component="p" sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.black, textAlign: "justify" }}>
             Beyond Borders: Shaping Sustainable Futures Together marks a new chapter for the annual RVRC Symposium, evolving 
             from a college platform into a regional stage for cross-institutional dialogue and collective action. 
             Grounded in RVRC's commitment to experiential learning and its established foundations in sustainability 
@@ -152,7 +152,7 @@ const Landing = () => {
             ASEAN, and Asia to exchange research, practice, and lived experience centered on socio-environmental sustainable futures. 
             Through project presentations, interactive sessions, and student roundtables, Beyond Borders puts conversation 
             at the heart of how participants and partners come together and co-create resilient, sustainable futures.
-          </p>
+          </Typography>
         </Stack>
       </Box>
 

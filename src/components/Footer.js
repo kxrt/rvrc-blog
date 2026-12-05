@@ -38,7 +38,7 @@ const Footer = ({ title = "RVRC Symposium 2027", logo = defaultLogo }) => {
               variant="h1"
               sx={{
                 mt: { xs: 0, md: 0 },
-                textAlign: "left",
+                textAlign: { xs: "center", md: "left" },
                 color: COLOURS.white,
                 fontSize: "24pt",
                 fontWeight: "Bold",

@@ -1,7 +1,7 @@
 import React from "react";
 import { Box, Grow, Stack, Typography } from "@mui/material";
 
-import RVRCStepper from "../../components/SwipeableTextMobileStepper";
+import RVRCStepper from "../../components/legacy/SwipeableTextMobileStepper";
 // import SignupButton from "../../components/legacy/shared/SignupButton";
 import ProgrammeHighlights from "../../components/highlights/ProgrammeHighlights";
 import PastSymposia from "../../components/legacy/shared/PastSymposia";

@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { Box, Typography } from "@mui/material";
 
-import RVRCStepper from "../../components/SwipeableTextMobileStepper";
+import RVRCStepper from "../../components/legacy/SwipeableTextMobileStepper";
 import SymposiumTheme from "../../components/legacy/2024/landing/SymposiumTheme";
 import ProgrammeHighlights from "../../components/highlights/ProgrammeHighlights";
 import StudentPoints from "../../components/legacy/2024/landing/StudentPoints";

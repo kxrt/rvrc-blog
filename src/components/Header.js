@@ -48,7 +48,7 @@ const Header = ({ headerLinks = [], logo = defaultLogo, logoLink = "/" }) => {
         <Container maxwidth="xl">
           <Toolbar 
             disableGutters
-            sx={{ py: 1 }}
+            sx={{ py: { xs: 0.5, md: 1 } }}
           >
             <Stack
               direction="row"
@@ -63,7 +63,12 @@ const Header = ({ headerLinks = [], logo = defaultLogo, logoLink = "/" }) => {
                 <img
                   src={logo}
                   alt="logo"
-                  style={{ height: "120px", padding: "0px" }}
+                  style={{
+                    height: "clamp(64px, 18vw, 88px)",
+                    maxWidth: "min(72vw, 360px)",
+                    objectFit: "contain",
+                    padding: "0px",
+                  }}
                 />
               </a>
               <IconButton

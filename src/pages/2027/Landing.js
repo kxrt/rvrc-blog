@@ -81,7 +81,7 @@ const Landing = () => {
               variant="h1"
               sx={{
                 color: COLOURS.white,
-                fontSize: { xs: "22pt", md: "50pt" },
+                fontSize: { xs: "18pt", md: "50pt" },
                 fontWeight: "bold",
               }}
             >
@@ -90,7 +90,7 @@ const Landing = () => {
             <Typography
               sx={{
                 color: COLOURS.white,
-                fontSize: { xs: "14pt", md: "18pt" },
+                fontSize: { xs: "12pt", md: "18pt" },
               }}
             >
               Empowering youth to shape a sustainable and equitable future
@@ -100,7 +100,7 @@ const Landing = () => {
             <Typography
               sx={{
                 color: COLOURS.white,
-                fontSize: { xs: "12pt", md: "14pt" },
+                fontSize: { xs: "10pt", md: "14pt" },
               }}
             >
               30 January 2027 | Ridge View Residential College

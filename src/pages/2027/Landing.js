@@ -71,6 +71,8 @@ const Landing = () => {
               position: "absolute",
               bottom: { xs: "10px", md: "80px" },
               width: "100%",
+              boxSizing: "border-box",
+              px: { xs: 2, sm: 3, md: 0 },
               zIndex: 2,
             }}
           >

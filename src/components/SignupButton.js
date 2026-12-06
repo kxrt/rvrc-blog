@@ -11,7 +11,7 @@ const SignupButton = ({ link, label = "REGISTER HERE" }) => {
       sx={{
         alignSelf: "center",
         textTransform: "none",
-        fontSize: "16pt",
+        fontSize: "14pt",
         backgroundColor: COLOURS.brandPurple,
         borderRadius: "16px",
         color: COLOURS.white,

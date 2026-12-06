@@ -2,7 +2,7 @@ import React from "react";
 import { Button } from "@mui/material";
 import { COLOURS } from "../constants/Colours";
 
-const SignupButton = ({ link, label = "Register Here!" }) => {
+const SignupButton = ({ link, label = "REGISTER HERE" }) => {
   return (
     <Button
       variant="contained"

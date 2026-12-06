@@ -19,11 +19,10 @@ const TimelineEvent = ({
   return (
     <TimelineItem>
       <TimelineOppositeContent
-        sx={{ m: "auto 0" }}
+        sx={{ m: "auto 0", fontSize: { xs: "0.75rem", md: "1rem" } }}
         variant="body2"
         color="text.secondary"
         fontFamily={"Jost"}
-        fontSize={"16px"}
       >
         {time}
       </TimelineOppositeContent>
@@ -46,10 +45,15 @@ const zipParallelSessions = (titles, locations) =>
     const location = locations[i];
     return (
       <Stack key={i}>
-        <Typography variant="h6" fontSize="18px" fontWeight="bold">
+        <Typography
+          variant="h6"
+          sx={{ fontSize: { xs: "0.875rem", md: "1.125rem" }, fontWeight: "bold" }}
+        >
           {title}
         </Typography>
-        <Typography mb="10px">{location}</Typography>
+        <Typography sx={{ fontSize: { xs: "0.75rem", md: "1rem" }, mb: "10px" }}>
+          {location}
+        </Typography>
       </Stack>
     );
   });

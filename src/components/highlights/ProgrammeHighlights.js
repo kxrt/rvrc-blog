@@ -15,6 +15,7 @@ const ProgrammeHighlights = ({ title, subtitle, events }) => {
               variant="h4"
               sx={{
                 color: COLOURS.accentGreen,
+                fontSize: { xs: "1.5rem", md: "2.125rem" },
               }}
             >
               {title}
@@ -27,6 +28,7 @@ const ProgrammeHighlights = ({ title, subtitle, events }) => {
             sx={{
               fontWeight: "bold",
               color: COLOURS.accentGreen,
+              fontSize: { xs: "1rem", md: "1.25rem" },
             }}>
               {subtitle} 
               </Typography>

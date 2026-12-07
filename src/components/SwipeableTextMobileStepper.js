@@ -20,7 +20,13 @@ function SwipeableTextMobileStepper({ images }) {
             <SwiperSlide key={step.label}>
               <Box
                 component="img"
-                sx={{ display: "block", objectFit: "cover", width: "100%", minHeight: { xs: "30vh" }, maxHeight: { md: "95vh" }}}
+                sx={{
+                  display: "block",
+                  objectFit: "cover",
+                  width: "100%",
+                  height: { xs: "55vh", md: "auto" },
+                  maxHeight: { md: "95vh" },
+                }}
                 src={step.imgPath}
                 alt={step.label}
               />

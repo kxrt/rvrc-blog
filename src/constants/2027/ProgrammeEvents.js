@@ -7,7 +7,6 @@ import {
   EmojiEvents,
   EmojiFoodBeverage,
   EmojiPeople,
-  Forest,
   Groups,
   Hiking,
   HowToReg,
@@ -129,10 +128,10 @@ export const thread1Events = [
     {
       time: "11:15am",
       course: "Ridge View Residential College, National University of Singapore",
-      titles: ["Framing the Land-Use Dilemma in Singapore: A Corpus Assisted Framing Analysis"],
-      abstract: "This study investigates how the Singapore government rhetorically frames the land-use dilemma between national development and biodiversity conservation in official communications. Using a corpus-assisted framing analysis, the author evaluated 1,670 sentences extracted from 49 filtered press releases and speeches published by the Urban Redevelopment Authority (URA) and the National Parks Board (NParks) between 2021 and 2025. Applying BERTopic for topic modeling alongside Robert Entman’s framing framework, the paper identifies four primary thematic frames corresponding to the broad pillars of sustainability: urban development, communal services, ecological conservation, and heritage preservation.   The findings reveal a significant structural imbalance in government messaging. Despite a deliberate selection bias toward sustainability-focused texts, socioeconomic considerations heavily dominate state discourse. The urban development frame—centered on housing and infrastructure needs—represents the largest proportion of communications, while green spaces are frequently framed through an anthropocentric lens as communal amenities for human recreation and bonding. Although NParks independently utilizes ecocentric framing grounded in ecological conservation science, overall official rhetoric prioritizes economic pragmatism and human utility. The paper concludes that this systemic anthropocentric orientation risks sidelining critical ecological trade-offs in public discourse.",
-      locations: ["Qiu Ziming"],
-      icon: <Forest />,
+      titles: ["Finding Common Ground"],
+      abstract: "Our presentation is on the concept of privilege in relation to race in Singapore. Specifically, we will be focusing within the field of education to provide deeper insight into how racial privilege can be seen in daily life, and because the audience of students will likely be able to relate personal experiences to the topic. We will be looking at this through the concept of intersectionality, e.g. how race and other social identities such as class and religion intersect, and how that creates privileges for certain groups.",
+      locations: ["Gao Yilun, Ting Pin Hao, Chow Jeng Han, Sun Zhuoran, Kaung Khant Zaw"],
+      icon: <Groups />,
     },
     {
       time: "11:30am",

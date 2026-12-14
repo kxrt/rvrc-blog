@@ -145,7 +145,7 @@ const Dialogue = () => {
             Overview
           </Typography>
           <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, textAlign: "center", fontStyle: "italic"}}>
-            Key Discussion Question: Is a shift to ecotourism in Southeast Asian viable?
+            Key Discussion Question: Is a shift to ecotourism in Southeast Asia viable?
           </Typography>
           <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, textAlign: "justify" }}>
             As Southeast Asia's natural landscapes face mounting pressure from mass tourism 

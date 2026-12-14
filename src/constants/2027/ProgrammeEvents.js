@@ -182,7 +182,7 @@ export const thread2Events = [
       time: "11:45am",
       course: "Ridge View Residential College, National University of Singapore",
       titles: ["Evolution of Dayak Culture amidst Sustainable Development in Borneo"],
-      abstract: "This interactive poster obtained the highest score for the Field Project assignment, which is based on the students’ engagements and experiences during the study trip to East Malaysia. The poster presents their insights on the topic of culture and the discourse surrounding its ‘preservation’, ‘dilution’ and ‘authenticity’ by unpacking what cultural change looks like for the Dayak community in Borneo through the diverse perspectives and voices from Sabah and Sarawak.",
+      abstract: "The indigenous Dayak communities of Sabah and Sarawak have seen their ways of life change drastically in recent decades, with several symbols and practices lost or commodified, and even their values subject to pressure. \nDuring our study trip to East Malaysia, we had our eyes opened and assumptions challenged by engagement with diverse communities and stakeholders. This presentation examines what cultural change looks like and the driving forces behind it, featuring the voices and perspectives of the Dayak community through clips of interviews conducted. \nEven more fundamentally, the presentation pushes for a re-evaluation of the predominant understanding of culture as a stagnant artefact to be 'preserved' in an 'authentic' form against the threat of 'dilution'.",
       locations: ["Iris Kok Yu Xi, Lim Kai Jie Zachary, Tara-Jade Sim, Vishesh Jally "],
       icon: <Public />,
     },

@@ -129,7 +129,7 @@ export const thread1Events = [
       time: "11:15am",
       course: "Ridge View Residential College, National University of Singapore",
       titles: ["Finding Common Ground"],
-      abstract: "Our presentation is on the concept of privilege in relation to race in Singapore. Specifically, we will be focusing within the field of education to provide deeper insight into how racial privilege can be seen in daily life, and because the audience of students will likely be able to relate personal experiences to the topic. We will be looking at this through the concept of intersectionality, e.g. how race and other social identities such as class and religion intersect, and how that creates privileges for certain groups.",
+      abstract: "Does everyone truly start from the same starting line? In Singapore's meritocratic education system, success is often attributed to hard work and ability, yet privileges tied to race and other social identities may create unequal opportunities that often go unnoticed. As university students navigating this very education system, we sought to explore how racial privilege manifests in everyday educational experiences, particularly how intersecting factors such as socioeconomic background and language shape individuals' opportunities and perceptions of fairness. While meritocracy promises to reward individual effort, to what extent are our educational journeys shaped by advantages we may not even recognise?",
       locations: ["Gao Yilun, Ting Pin Hao, Chow Jeng Han, Sun Zhuoran, Kaung Khant Zaw"],
       icon: <Groups />,
     },

@@ -1,6 +1,7 @@
 import WWF from "../../assets/2027/partners/wwf.webp";
 import A1 from "../../assets/2027/partners/a1.webp";
 import NES from "../../assets/2027/partners/nes.webp";
+import Crunchy from "../../assets/2027/partners/crunchy.webp";
 
 import Ateneo from "../../assets/2027/delegates/ateneo.webp";
 import Macau from "../../assets/2027/delegates/macau.webp";
@@ -22,6 +23,12 @@ const communityPartners = [
     title: "Lightning Workshops",
     biography: "A1 Environment is a Singapore-based circular economy company transforming used coffee grounds into sustainable materials and products. We collect coffee waste from cafés, hotels, offices and malls, and work with research partners and manufacturers to convert it into innovative, usable materials. Our goal is simple: turn waste into resources.",
     image: A1,
+  },
+  {
+    name: "Crunchy Teeth",
+    title: "Community Booths",
+    biography: "Crunchy Teeth by Works of Hope is a Singapore social enterprise bakery that trains and employs youths and adults on the autism spectrum. We work to understand, connect with, teach and support our interns, empowering them with relevant workplace skills. Crunchy Teeth champions inclusive employment and a society that treats autistic people as equals, values their contributions and offers fair opportunities to thrive.",
+    image: Crunchy,
   },
   {
     name: "NUS Entrepreneurship Society",

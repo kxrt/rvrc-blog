@@ -57,14 +57,14 @@ const Thread1 = () => {
         >
           <Stack spacing={1}>
             <Typography sx={{ fontSize: { md: FONT_SIZES.descriptionText }, color: COLOURS.white, textAlign: "justify" }}>
-              Focused on environmental sustainability in Singapore and across the region, presentations 
-              in this thread explore the nexus between biodiversity conservation and sustainable development, 
-              while examining how policymaking can strengthen community and environmental resilience. 
+              Presentations in this thread explore the interconnected challenges of environmental sustainability, 
+              social equity, and community resilience in Singapore and across the region. They examine the nexus 
+              between biodiversity conservation and sustainable development, while considering how policymaking 
+              and social structures shape opportunities and strengthen community and environmental resilience. 
               The thread further showcases student workplace readiness through internships and industry-partnered 
-              projects that provide authentic learning experiences beyond the classroom. By applying 
-              their knowledge to real-world challenges, students are empowered to think critically, 
-              develop professional skills, and develop their capacity to drive meaningful change in support 
-              of the sustainable development goals. 
+              projects that provide authentic learning experiences beyond the classroom. By applying their knowledge 
+              to real-world challenges, students are empowered to think critically, develop professional skills, 
+              and build their capacity to drive meaningful change in support of the sustainable development goals.
             </Typography>
           </Stack>
         </Grow>

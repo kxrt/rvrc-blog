@@ -7,7 +7,7 @@ import {
 import { COLOURS } from "../constants/Colours";
 
 const PosterGrid = ({ posters }) => (
-    <Grid container spacing={2} sx={{ mx: "auto", mt: 1, width: "90%" }}>
+    <Grid container spacing={2} justifyContent="center" sx={{ mx: "auto", mt: 1, width: "90%" }}>
         {posters.map((poster) => (
             <Grid item xs={12} sm={6} key={poster.title}>
                 <Card
